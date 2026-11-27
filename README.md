@@ -4,8 +4,6 @@ Software Engineer | Senior Java Backend Developer | Spring Boot | Microservices
 
 I'm a Software Engineer with 5+ years of experience building and maintaining enterprise web applications, specializing in Java, Spring Boot, REST APIs, microservices, and relational databases.
 
-I'm passionate about software architecture, clean code, scalable systems, and continuous learning.
-
 🌎 Based in El Salvador | Open to Remote Opportunities
 
 ```javascript
@@ -14,42 +12,28 @@ const aboutMe = {
   code: ["Java", "JavaScript", "TypeScript", "HTML", "CSS", "Python", "SQL"],
   technologies: {
     frontEnd: {
-      js: ["jQuery", "Ajax", "React", "Vue"],
+      js: ["React", "Vue", "jQuery", "Ajax"],
       css: ["Bootstrap", "Sass", "Tailwind"]
     },
     backEnd: {
-      java: ["Spring", "Thymeleaf", "JSF", "Hibernate"],
+      java: ["Spring Boot", "Spring Framework", "Hibernate", "Thymeleaf", "JSF"],
       nodejs: ["Node.js", "Express"]
     },
-    databases: ["Oracle", "MySQL", "SQL Server", "MongoDB", "SQLite", "PostgreSQL"],
+    databases: ["Oracle", "MySQL", "SQL Server", "PostgreSQL", "MongoDB", "SQLite"],
     mobile: ["Android", "Flutter"],
-    devOps: ["Docker", "Git"]
+    tools: ["Docker", "Git", "Maven", "Postman"]
   },
   currentOccupation: ["Open for job opportunities"],
   challenge: "Learning React + TypeScript",
 };
 ```
 
-<!--
-**luigis07/luigis07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/luigis07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="luigis07" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/luigi07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="luigi07" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/luigi07" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
 </p>
--->
 
 <h3 align="left">Languages and Tools:</h3>
 
