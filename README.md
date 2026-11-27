@@ -1,6 +1,12 @@
 ### Hi, I'm Luis Gonzalez 👋
 
-I’m a backend developer specialized in **Java + Spring Boot**, currently expanding my skills into **React + TypeScript** to become a strong full-stack developer.
+Software Engineer | Senior Java Backend Developer | Spring Boot | Microservices
+
+I'm a Software Engineer with 5+ years of experience building and maintaining enterprise web applications, specializing in Java, Spring Boot, REST APIs, microservices, and relational databases.
+
+I'm passionate about software architecture, clean code, scalable systems, and continuous learning.
+
+🌎 Based in El Salvador | Open to Remote Opportunities
 
 ```javascript
 const aboutMe = {
