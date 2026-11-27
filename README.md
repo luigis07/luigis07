@@ -172,9 +172,9 @@ const aboutMe = {
 </p>
 
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=luigis07&layout=compact)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=luigis07&layout=compact)
 
-![Luis's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=luigis07&show_icons=true)
+![Luis's GitHub stats](https://github-stats-extended.vercel.app/api?username=luigis07&show_icons=true)
 
 <h3 align="left">Support:</h3>
 <p>
